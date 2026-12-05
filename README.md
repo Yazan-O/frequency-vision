@@ -1,6 +1,14 @@
-<p align="center"><b>Proud submission to the OpenCV AI Competition 2026 (powered by AWS)</b></p>
+<p align="center">
+  <a href="https://www.youtube.com/live/TNcrCUnTYHk?t=6155">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/figures/award-cool-dark.svg">
+      <img src="docs/figures/award-cool.svg" alt="Winner, Best Use of COOL Award, OpenCV AI Competition 2026 powered by AWS. Top 7 featured finalist out of 522 projects and 6,300+ participants. Watch the live reveal at 1:42:35." width="880">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
+  <a href="https://www.youtube.com/live/TNcrCUnTYHk?t=6155"><img alt="Winner: Best Use of COOL Award, OpenCV AI Competition 2026" src="https://img.shields.io/badge/OpenCV%20AI%202026-Best%20Use%20of%20COOL%20Winner-FF5A1F"></a>
   <img alt="OpenCV 5" src="https://img.shields.io/badge/OpenCV-5-5C3EE8?logo=opencv&logoColor=white">
   <img alt="COOL on AWS Graviton4" src="https://img.shields.io/badge/COOL-AWS%20Graviton4-FF9900">
   <img alt="Amazon Bedrock, Claude Sonnet 4.6" src="https://img.shields.io/badge/Amazon%20Bedrock-Claude%20Sonnet%204.6-232F3E">
@@ -20,6 +28,7 @@
 </p>
 
 <p align="center">
+  <b>🏆&nbsp;Award:</b> <a href="https://www.youtube.com/live/TNcrCUnTYHk?t=6155">Best Use of COOL Winner (1:42:35)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.youtube.com/live/TNcrCUnTYHk?t=1997">Top 7 Live Spotlight (33:17)</a><br>
   <b>▶&nbsp;Video:</b> <a href="https://youtu.be/KSkdlCEsu84">youtu.be/KSkdlCEsu84</a>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Repo:</b> <a href="https://github.com/Yazan-O/frequency-vision">github.com/Yazan-O/frequency-vision</a>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Live:</b> <a href="https://100-27-6-111.sslip.io">100-27-6-111.sslip.io</a> (no login, served by COOL on Graviton4)<br>
   <b>Team:</b> Mohamad Yazan Sadoun, PhD candidate, Electrical and Computer Engineering, University of Oklahoma
 </p>
@@ -53,9 +62,34 @@ Frequency Vision confirms drones by their propeller hum, in three moves:
 
 All image and event work runs in OpenCV 5. The live endpoint runs COOL, the cloud-optimized OpenCV 5 build, on an AWS Graviton4 `c8g.medium`.
 
+## Winner: Best Use of COOL Award
+
+Frequency Vision won the **Best Use of COOL (Cloud-Optimized OpenCV Library) Award** at the **OpenCV AI Competition 2026 (powered by AWS)** and was featured live among the **Top 7 highest-scoring projects** out of **522 submissions** and **6,300+ participants**.
+
+- **Watch the live award reveal (1:42:35):** [OpenCV AI Competition 2026 Winners Announcement](https://www.youtube.com/live/TNcrCUnTYHk?t=6155)
+- **Watch the Top 7 project spotlight and judge panel (33:17):** [Live demo playback and panel discussion](https://www.youtube.com/live/TNcrCUnTYHk?t=1997)
+
+What the OpenCV and AWS panel said on stream:
+
+> "One of those that took us by surprise when we saw it, but it totally made sense once we had the chance to review the project... there's room out there for stuff like this that is detecting or categorizing things in new and different ways."
+>
+> **Phil Nelson**, Director of Content & Creative, OpenCV ([1:42:53](https://www.youtube.com/live/TNcrCUnTYHk?t=6173))
+
+> "Great project, and I really love the personality that was brought into the final presentation as well."
+>
+> **Dr. Satya Mallick**, CEO, OpenCV.org ([1:43:30](https://www.youtube.com/live/TNcrCUnTYHk?t=6210))
+
+> "This is maybe one of the first examples I've seen where the capabilities go beyond vision, right, to the frequency detector as well... pairing that with vision can start to give much higher credence to discerning the drone versus the bird."
+>
+> **David Randall**, AWS Judge ([35:54](https://www.youtube.com/live/TNcrCUnTYHk?t=2154))
+
+> "Love to see event cameras... that always gives bonus points for me."
+>
+> **Paul Schroeder**, Tangram Vision Judge ([1:43:43](https://www.youtube.com/live/TNcrCUnTYHk?t=6223))
+
 ## What judges asked for
 
-Frequency Vision meets every final submission requirement and enters the overall awards and both featured paths: Best Use of COOL and Agentic Vision. Each line below links to its evidence. The same map is machine-readable at [`/api/summary`](https://100-27-6-111.sslip.io/api/summary) under `judging`.
+Frequency Vision met every final submission requirement, placed in the Top 7 featured projects overall, and won the Best Use of COOL Award. Each line below links to its evidence. The same map is machine-readable at [`/api/summary`](https://100-27-6-111.sslip.io/api/summary) under `judging`.
 
 ### Submission requirements
 
