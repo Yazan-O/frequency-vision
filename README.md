@@ -1,8 +1,15 @@
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/figures/logo-dark.svg">
+    <img src="docs/figures/logo.svg" alt="Frequency Vision: a quadcopter with spinning propellers and the project name" width="560">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://www.youtube.com/live/TNcrCUnTYHk?t=6155">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/figures/award-cool-dark.svg">
-      <img src="docs/figures/award-cool.svg" alt="Winner, Best Use of COOL Award, OpenCV AI Competition 2026 powered by AWS. Top 7 featured finalist out of 522 projects and 6,300+ participants. Watch the live reveal at 1:42:35." width="880">
+      <img src="docs/figures/award-cool.svg" alt="Winner, Best Use of COOL Award, OpenCV AI Competition 2026, powered by AWS. 6,300+ participants, 522 projects submitted, featured live among the Top 7 highest-scoring projects. Live reveal at 1:42:35. Below the title: 40 ms of the real propeller hum recorded by the event camera on FRED test sequence 202, one blade pass about every 3.1 ms." width="880">
     </picture>
   </a>
 </p>
@@ -21,14 +28,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/figures/logo-dark.svg">
-    <img src="docs/figures/logo.svg" alt="Frequency Vision: a quadcopter with spinning propellers and the project name" width="560">
-  </picture>
-</p>
-
-<p align="center">
-  <b>🏆&nbsp;Award:</b> <a href="https://www.youtube.com/live/TNcrCUnTYHk?t=6155">Best Use of COOL Winner (1:42:35)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.youtube.com/live/TNcrCUnTYHk?t=1997">Top 7 Live Spotlight (33:17)</a><br>
+  <b>Award:</b> <a href="https://www.youtube.com/live/TNcrCUnTYHk?t=6155">Best Use of COOL, live reveal (1:42:35)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.youtube.com/live/TNcrCUnTYHk?t=1997">Top 7 live spotlight and judge panel (33:17)</a><br>
   <b>▶&nbsp;Video:</b> <a href="https://youtu.be/KSkdlCEsu84">youtu.be/KSkdlCEsu84</a>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Repo:</b> <a href="https://github.com/Yazan-O/frequency-vision">github.com/Yazan-O/frequency-vision</a>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Live:</b> <a href="https://100-27-6-111.sslip.io">100-27-6-111.sslip.io</a> (no login, served by COOL on Graviton4)<br>
   <b>Team:</b> Mohamad Yazan Sadoun, PhD candidate, Electrical and Computer Engineering, University of Oklahoma
 </p>

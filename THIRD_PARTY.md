@@ -58,7 +58,7 @@ Detector weights: fine-tuned with Ultralytics (AGPL-3.0) from its YOLOv8n pretra
 | COOL, Cloud Optimized OpenCV for AWS Graviton4 (AWS Marketplace) | Commercial Marketplace licence; runs the live endpoint and the benchmark on our own subscribed instances, nothing redistributed |
 | three.js 0.160.0 (loaded from cdn.jsdelivr.net by `app/static/deck.html`) | MIT |
 | sslip.io | Free wildcard DNS service for the endpoint host name |
-| Fonts Archivo, Unbounded and JetBrains Mono (Google Fonts; the README logo embeds Unbounded SemiBold outlines in `docs/figures/wordmark.json`) | SIL Open Font License 1.1 |
+| Fonts Archivo, Unbounded and JetBrains Mono (Google Fonts; the README logo embeds Unbounded SemiBold outlines in `docs/figures/wordmark.json`, and `docs/figures/award-cool*.svg` embed Unbounded, Archivo and JetBrains Mono outlines) | SIL Open Font License 1.1 |
 
 ## Cited reference values
 
